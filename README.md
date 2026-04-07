@@ -21,12 +21,6 @@ Expert in **React, Node.js, Python, and n8n**. I specialize in transforming comp
 
 ## 📊 GitHub Stats
 <table align="center">
-  <tr>
-    <td valign="top" width="50%">
-    </td>
-    <td valign="top" width="50%">
-    </td>
-  </tr>
 </table>
 
 <p align="center">
