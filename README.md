@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Bryan Victor!
 ### 🚀 Full Stack Developer | Automation Manager
 
-I'm a passionate developer focused on building end-to-end applications, from responsive interfaces to scalable architectures. My goal is to transform complex problems into elegant, automated solutions.
+Expert in **React, Node.js, Python, and n8n**. I specialize in transforming complex manual workflows into scalable digital solutions, bridging the gap between high-performance interfaces and intelligent backend automation.
 
 ---
 
