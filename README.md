@@ -23,10 +23,8 @@ Expert in **React, Node.js, Python, and n8n**. I specialize in transforming comp
 <table align="center">
   <tr>
     <td valign="top" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=BriaNvmE03&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
     </td>
     <td valign="top" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BriaNvmE03&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
     </td>
   </tr>
 </table>
