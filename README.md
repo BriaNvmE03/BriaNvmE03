@@ -7,7 +7,7 @@ I'm a passionate developer focused on building end-to-end applications, from res
 
 ## 🛠️ My Focus
 - **Frontend:** Crafting dynamic and responsive user experiences with **React**, **Next.js**, **HTML5**, and **CSS3**.
-- **Backend & Automation:** Building robust **REST APIs** and automation workflows using **Node.js**, **Python**, **Prisma**, and **n8n**.
+- **Backend & Automation:** Building robust **REST APIs** and automation workflows using **Node.js**, **Python**, **Prisma**.
 - **Infrastructure & Data:** Managing containers with **Docker**, cloud solutions via **AWS**, and relational data with **PostgreSQL**.
 
 ---
